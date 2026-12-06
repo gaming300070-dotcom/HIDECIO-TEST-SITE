@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="500" height="500">
+  <defs>
+    
+    <linearGradient id="blueArcGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#072b85" />
+      <stop offset="55%" stop-color="#0082d9" />
+      <stop offset="100%" stop-color="#0052b4" />
+    </linearGradient>
+
+    
+    <linearGradient id="blueLetterGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0094e8" />
+      <stop offset="50%" stop-color="#005bb8" />
+      <stop offset="100%" stop-color="#062778" />
+    </linearGradient>
+
+    
+    <linearGradient id="greenLeafGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2e8b22" />
+      <stop offset="50%" stop-color="#58b828" />
+      <stop offset="100%" stop-color="#9ad929" />
+    </linearGradient>
+
+    
+    <linearGradient id="greyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#b5b8bc" />
+      <stop offset="50%" stop-color="#808387" />
+      <stop offset="100%" stop-color="#55585c" />
+    </linearGradient>
+  </defs>
+
+  
+  <path d="M 225 82 C 110 88, 28 182, 32 295 C 36 408, 130 492, 248 492 C 335 492, 405 445, 442 382 C 392 435, 322 465, 245 462 C 145 458, 72 378, 72 278 C 72 185, 135 108, 225 82 Z" fill="#080808" />
+
+  
+  <path d="M 25 232 C 38 112, 140 22, 265 25 C 392 28, 488 132, 485 260 C 482 365, 402 452, 295 462 C 382 432, 442 352, 442 255 C 442 145, 355 62, 248 62 C 148 62, 62 132, 25 232 Z" fill="url(#blueArcGrad)" />
+
+  
+  <path d="M 122 178 C 155 112, 238 88, 308 115 C 292 122, 280 130, 270 140 C 215 125, 158 142, 122 178 Z" fill="url(#greenLeafGrad)" />
+
+  
+  <path d="M 262 205 C 252 162, 272 132, 315 122 C 335 117, 348 110, 358 102 C 365 148, 345 198, 295 208 C 285 210, 276 210, 268 208 C 282 182, 302 162, 325 148 C 298 158, 276 178, 262 205 Z" fill="url(#greenLeafGrad)" />
+
+  
+  <path d="M 168 162 L 152 170 L 155 186 L 142 195 L 127 187 L 114 202 L 124 216 L 116 230 L 99 229 L 93 248 L 108 258 L 106 274 L 91 280 L 93 300 L 110 303 L 115 318 L 103 330 L 113 347 L 129 343 L 140 355 L 134 371 L 151 382 L 168 370 L 168 345 C 145 328, 132 300, 132 268 C 132 236, 145 208, 168 191 Z" fill="url(#blueLetterGrad)" />
+
+  
+  <path d="M 178 160 L 216 160 L 216 256 L 270 256 L 270 214 L 308 214 L 308 384 L 270 384 L 270 292 L 216 292 L 216 368 L 178 348 Z" fill="url(#blueLetterGrad)" />
+
+  
+  <path d="M 178 358 L 216 378 L 254 392 L 254 402 L 216 388 L 178 368 Z" fill="url(#blueLetterGrad)" />
+  <path d="M 178 375 L 216 395 L 254 409 L 254 419 L 216 405 L 178 385 Z" fill="url(#blueLetterGrad)" />
+  <path d="M 178 392 L 216 412 L 254 426 L 254 436 L 216 422 L 178 402 Z" fill="url(#blueLetterGrad)" />
+
+  
+  <path d="M 320 208 C 336 198, 348 186, 358 172 L 358 384 L 320 384 Z" fill="url(#greyGrad)" />
+
+  
+  <path d="M 366 165 L 384 174 L 380 190 L 392 200 L 408 193 L 420 209 L 409 223 L 416 237 L 433 237 L 438 256 L 422 265 L 423 281 L 438 288 L 435 307 L 418 309 L 412 324 L 424 336 L 413 353 L 397 348 L 385 359 L 390 375 L 372 385 L 366 380 L 366 346 C 388 329, 401 301, 401 270 C 401 239, 388 212, 366 195 Z" fill="url(#greyGrad)" />
+</svg>
