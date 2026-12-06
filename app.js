@@ -22,7 +22,7 @@ function nav(){
  $('#nav').innerHTML=`<ul>${li('#/','home')}
  ${dd('about',a('#/about',pick('من نحن','Who we are'))+a('#/partners',pick('الشركاء والوكالات','Partners & agencies'))+a('#/events',pick('مساهماتنا وفعالياتنا','Events')))}
  ${dd('sectors',CATS.map(c=>a('#/products/'+c.id,t(c))).join(''))}
- ${dd('prod',a('#/products',pick('كل المنتجات والخامات','All products'))+a('#/solutions',pick('حلول وخطوط الإنتاج','Production-line solutions'))+a(C.siteUrl?'assets/catalog.pdf':'assets/catalog.pdf',pick('تحميل الكتالوج','Download catalog')))}
+ ${dd('prod',a('#/products',pick('المنتجات والخامات','Products & materials'))+a('#/solutions',pick('حلول وخطوط الإنتاج','Production-line solutions'))+a(C.siteUrl?'assets/catalog.pdf':'assets/catalog.pdf',pick('تحميل الكتالوج','Download catalog')))}
  ${li('#/partners','partners')}${li('#/articles','articles')}${li('#/contact','contact')}</ul>
  <div class="tools"><button class="ic" id="lg" aria-label="Language">${L()?'EN':'عربي'}</button><button class="ic" id="th" aria-label="Theme">${document.documentElement.dataset.theme==='dark'?'☀':'☾'}</button></div>`;
  $('#skip').textContent=s2(S.skip);
