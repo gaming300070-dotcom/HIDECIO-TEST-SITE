@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" width="900" height="320">
+  <defs>
+    <linearGradient id="titleBlueGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0a58ca" />
+      <stop offset="55%" stop-color="#083b99" />
+      <stop offset="100%" stop-color="#052163" />
+    </linearGradient>
+    <filter id="textShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#000000" flood-opacity="0.18" />
+    </filter>
+  </defs>
+
+  <text x="450" y="95" text-anchor="middle" font-family="&#39;Cairo&#39;, &#39;Tajawal&#39;, &#39;Segoe UI&#39;, Tahoma, Arial, sans-serif" font-size="74" font-weight="800" fill="url(#titleBlueGrad)" filter="url(#textShadow)">هيديكو انترناشونال</text>
+
+  <text x="450" y="155" text-anchor="middle" font-family="&#39;Cairo&#39;, &#39;Tajawal&#39;, &#39;Segoe UI&#39;, Tahoma, Arial, sans-serif" font-size="38" font-weight="700" fill="#111111">للتوريدات والحلول الصناعية</text>
+
+  <text x="450" y="222" text-anchor="middle" font-family="&#39;Montserrat&#39;, &#39;Segoe UI&#39;, Arial, Helvetica, sans-serif" font-size="48" font-weight="800" letter-spacing="1.5" fill="url(#titleBlueGrad)" filter="url(#textShadow)">HIDECO INTERNATIONAL</text>
+
+  <text x="450" y="275" text-anchor="middle" font-family="&#39;Montserrat&#39;, &#39;Segoe UI&#39;, Arial, Helvetica, sans-serif" font-size="31" font-weight="600" letter-spacing="0.5" fill="#1a1a1a">Industrial Supplies &amp; Solutions</text>
+</svg>
